@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: #0f5132;
+  color: white;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+nav {
+  margin-top: 10px;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.1);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background: #198754;
+}
+
+section {
+  padding: 40px 20px;
+  margin: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+h2 { color: #0f5132; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table, th, td { border: 1px solid #ccc; }
+th, td { padding: 10px; text-align: center; }
+th { background: #d1e7dd; }
+
+.slideshow-container {
+  position: relative;
+  max-width: 600px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.slide { display: none; padding: 30px; background: #198754; color: white; text-align: center; border-radius: 10px; }
+.fade { animation: fade 1s; }
+
+@keyframes fade { from {opacity: 0.4;} to {opacity: 1;} }
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  background: rgba(0,0,0,0.5);
+  border-radius: 50%;
+  user-select: none;
+}
+.prev { left: 10px; }
+.next { right: 10px; }
+
+form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 10px; }
+input, textarea { padding: 10px; font-size: 1rem; border-radius: 5px; border: 1px solid #999; }
+input[type="submit"] { background: #0f5132; color: white; border: none; font-weight: bold; cursor: pointer; }
+input[type="submit"]:hover { background: #198754; }
+
+footer { background: #0f5132; color: white; text-align: center; padding: 15px; margin-top: 40px; }

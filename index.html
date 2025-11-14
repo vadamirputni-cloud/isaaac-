@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milimani Secondary School-Kwanza LMS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <div class="school-info">
+      <h1>Milimani Secondary School-Kwanza LMS</h1>
+      <p>Teacher: Mr Isaac Nyongesa</p>
+    </div>
+    <div class="profile">
+      <img src="nyongesa.jpg" alt="Teacher">
+    </div>
+  </div>
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#attendance">Attendance</a>
+    <a href="#grades">Grades</a>
+    <a href="#assignments">Assignments</a>
+    <a href="#notes">Sliding Notes</a>
+    <a href="#videos">Lessons</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<!-- Dashboard -->
+<section id="dashboard">
+  <h2>📘 Dashboard</h2>
+  <p>
+    This is Milimani Secondary School Kwanza. I am Mr Isaac Nyongesa, a dedicated educator committed to helping every learner achieve their full potential.
+    I believe in creating a welcoming, inspiring, and supportive environment where students thrive academically and personally.
+  </p>
+  <img src="milimani.jpg" alt="Milimani Secondary School" style="width:100%; max-width:600px; display:block; margin-top:20px; border-radius:10px;">
+</section>
+
+
+<!-- Attendance -->
+<section id="attendance">
+  <h2>📅 Weekly Attendance</h2>
+  <table>
+    <tr>
+      <th>Name</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th>
+    </tr>
+    <tr><td>Faith Ndanu</td><td>✔️</td><td>✔️</td><td>✔️</td><td>❌</td><td>✔️</td></tr>
+    <tr><td>Brian Kyalo</td><td>✔️</td><td>❌</td><td>✔️</td><td>✔️</td><td>✔️</td></tr>
+    <tr><td>Shawn Otieno</td><td>❌</td><td>✔️</td><td>✔️</td><td>✔️</td><td>❌</td></tr>
+    <tr><td>Grace Wayua</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td></tr>
+    <!-- Add more students here -->
+  </table>
+</section>
+
+<!-- Grades -->
+<section id="grades">
+  <h2>📝 Student Grades</h2>
+  <table>
+    <tr>
+      <th>Name</th><th>Kiswahili</th><th>CRE</th>
+    </tr>
+    <tr><td>Faith Ndanu</td><td>78</td><td>81</td></tr>
+    <tr><td>Brian Kyalo</td><td>88</td><td>74</td></tr>
+    <tr><td>Shawn Otieno</td><td>65</td><td>69</td></tr>
+    <tr><td>Grace Wayua</td><td>92</td><td>89</td></tr>
+    <!-- Add more students here -->
+  </table>
+</section>
+
+<!-- Assignments -->
+<section id="assignments">
+  <h2>📄 Assignments</h2>
+  <p>Open or download your assignment:</p>
+  <iframe src="Untitled design.pdf" width="100%" height="400px"></iframe>
+  <a href="Untitled design.pdf" download>⬇ Download Assignment</a>
+</section>
+<section id="assignments">
+  <h2>📄 Assignments</h2>
+  <p>Open or download your assignment:</p>
+  <iframe src="What is hyperinflation, and how is it different from regular inflation.pdf" width="100%" height="400px"></iframe>
+  <a href="What is hyperinflation, and how is it different from regular inflation.pdf" download>⬇ Download Assignment</a>
+</section>
+<section id="assignments">
+  <h2>📄 Assignments</h2>
+  <p>Open or download your assignment:</p>
+  <iframe src="Untitled design.pdf" width="100%" height="400px"></iframe>
+  <a href="Untitled design.pdf" download>⬇ Download Assignment</a>
+</section>
+<!-- Sliding Notes -->
+<section id="notes">
+  <h2>📝 Sliding Notes</h2>
+  <div class="slideshow-container">
+    <div class="slide fade"><div class="note">Note 1: Remember to submit your assignments on time.</div></div>
+    <div class="slide fade"><div class="note">Note 2: Study chapters 3 and 4 for tomorrow's test.</div></div>
+    <div class="slide fade"><div class="note">Note 3: Group project is due next Friday.</div></div>
+
+    <a class="prev" onclick="changeSlide(-1)">❮</a>
+    <a class="next" onclick="changeSlide(1)">❯</a>
+  </div>
+</section>
+
+<!-- Lesson Videos -->
+<section id="videos">
+  <h2>🎥 Class Lessons</h2>
+  <video width="600" controls>
+    <source src="Lesson1.mp4" type="video/mp4">
+  </video>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>📧 Contact Teacher</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Type your message..."></textarea>
+    <input type="submit" value="Send Message">
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Mwingi Star Academy</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
